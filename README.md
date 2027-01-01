@@ -1,16 +1,44 @@
-## Hi there 👋
 
-<!--
-**alyaafauziah/alyaafauziah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# hey, i'm alyaa! ☁️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### an IT student who likes figuring things out.
+
+Indonesia · Smart City Information Systems
+
+</div>
+
+---
+
+### a little about me
+
+Hi! I'm **Alyaa**, an Information Systems student who spends her time learning how technology works and occasionally wondering why the code doesn't work.
+
+I'm into building things, exploring new technologies, and understanding what's happening behind the screen.
+
+### things i'm interested in
+
+- 💻 Web development & building digital products
+- 🔐 Information systems security
+- 🤖 AI and emerging technologies
+- 📊 Data and how it tells a story
+- 🏙️ Smart city innovations
+
+### currently learning & working with
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
+
+<div align="center">
+
+*still learning, still curious, and probably debugging something right now.*
+
+</div>
